@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cleanable — On-Device Storage, Contacts, Calendar &amp; Gmail Cleaner</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0b0f;
+      --card: #18181d;
+      --text: #f5f5f7;
+      --muted: #a1a1a8;
+      --accent: #409cff;
+      --border: #2c2c34;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f5f7;
+        --card: #ffffff;
+        --text: #111114;
+        --muted: #5c5c66;
+        --accent: #005bd3;
+        --border: #dcdce2;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    h1 { font-size: 2.25rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .tagline { font-size: 1.1rem; color: var(--muted); margin: 0 0 32px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 { font-size: 1.1rem; margin: 0 0 6px; }
+    .card p { margin: 0; color: var(--muted); }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Cleanable</h1>
+    <p class="tagline">An on-device cleaner for your iPhone &amp; iPad. Nothing is chosen in advance, and nothing changes without your confirmation.</p>
+
+    <div class="card">
+      <h2>Gmail Cleaner</h2>
+      <p>Groups newsletters and bulk senders using email headers only (<code>From</code>, <code>Subject</code>, <code>List-Unsubscribe</code>, and labels). Cleanable never reads email body text or attachments. Selected emails are moved to Gmail's Trash and can be put back within 30 days.</p>
+    </div>
+
+    <div class="card">
+      <h2>Photos, Videos &amp; WhatsApp Media</h2>
+      <p>Finds exact duplicates, similar shots, large videos, screenshots, blurry photos, and WhatsApp album clutter locally on your device.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contacts &amp; Calendar Cleanup</h2>
+      <p>Detects duplicate, incomplete, and suspicious contacts with a merge preview and 30-day undo journal, and cleans old or duplicate calendar events while protecting birthdays, anniversaries, and recurring events.</p>
+    </div>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </footer>
+  </main>
+</body>
+</html>
